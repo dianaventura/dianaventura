@@ -2,7 +2,7 @@
 
 Welcome to my github!🌸✨
 
-- 🔭 Since graduating I am worked as a Software Engineer and now I'm freestyling.
+- 🔭 This is where my freestyle projects live.
 - 🌱 Right now my main interests are App Development.
 - 🤔 I’m always looking for help with content ideas! The best way to reach me is through [LinkedIn!](https://www.linkedin.com/in/diana-ventura-v/).
 
