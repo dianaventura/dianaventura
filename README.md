@@ -1,6 +1,6 @@
 ### Hi there! My name is Diana Ventura👋
 
-Welcomne to my github!🌸✨
+Welcome to my github!🌸✨
 
 - 🔭 Since graduating I am worked as a Software Engineer and now I'm freestyling.
 - 🌱 Right now my main interests are App Development.
